@@ -83,3 +83,7 @@ redact-screenshot job.json --editor review.html
 ```
 
 --editor writes a local HTML editor for one job (maximum 16 million pixels), without creating a final output. Draw, move or resize rectangles, edit numeric bounds, and explicitly accept or remove every rectangle before downloading a flattened final PNG or normalized recipe. The HTML embeds the original image and must not be shared as a redacted result. Recipes use reference_size [width,height], normalized_rectangles with finite 0..1 exclusive bounds, and allow_scale false by default; scaling requires explicit true and matching aspect ratio, with bounds rounded outward. Overlapping redacted_pixels_total now counts the pixel union and drawing follows exclusive right/bottom bounds. --metadata-review reports output metadata field names and EXIF counts without values; CLI final PNGs are rebuilt from fresh RGB pixels. Existing source/output protections and opt-in OCR suggestions remain.
+
+## Export a reviewed RGB image as a raster PDF
+
+Run python -m screenshot_redaction_assistant.pdf_copy reviewed.png page.pdf on a flattened, visually reviewed RGB PNG. This creates a new PDF and prints its SHA-256 digest. Use the digest with Blackout Proof. Review the result visually because visible pixels can still contain private information.

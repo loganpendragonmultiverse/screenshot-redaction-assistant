@@ -39,3 +39,7 @@ FIXTURE_DIR=/tmp/fresh-browser-fixtures node tests/browser_acceptance.mjs
 ```
 
 For an external Playwright installation, set `PLAYWRIGHT_MODULE` to its absolute `index.mjs` path. Browser JSON receipts and downloaded test artifacts stay in the fixture directory. Use a new directory for another run so output protection remains exercised. Apply exported recipes to their matching synthetic source and compare decoded PNG pixels.
+
+## Export a reviewed RGB image as a raster PDF
+
+Run python -m screenshot_redaction_assistant.pdf_copy reviewed.png page.pdf on a flattened, visually reviewed RGB PNG. This creates a new PDF and prints its SHA-256 digest. Use the digest with Blackout Proof. Review the result visually because visible pixels can still contain private information.

@@ -1,5 +1,9 @@
 # Changelog
 
+## Unreleased · December 14, 2026
+
+- Export a reviewed RGB image as a raster PDF.
+
 ## 1.4.0
 
 - Require terminal or browser review before applying OCR suggestions; interrupted terminal review leaves no outputs.
