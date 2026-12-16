@@ -13,7 +13,7 @@
 - Export the final image only after every rectangle has been accepted.
 
 
-## Current release 1.4.0
+## Review and coordinate handling (1.4.0)
 
 OCR candidates require `--review` or `--editor`; `--suggest-ocr` alone stops before reading inputs or creating outputs. Terminal review supports keep, skip and correction; the browser starts every candidate pending.
 
@@ -87,3 +87,7 @@ redact-screenshot job.json --editor review.html
 ## Export a reviewed RGB image as a raster PDF
 
 Run python -m screenshot_redaction_assistant.pdf_copy reviewed.png page.pdf on a flattened, visually reviewed RGB PNG. This creates a new PDF and prints its SHA-256 digest. Use the digest with Blackout Proof. Review the result visually because visible pixels can still contain private information.
+
+## Release 1.5.0
+
+Export a reviewed RGB image as a raster PDF. Image processing now requires Pillow 13 and Python 3.11 or newer.
