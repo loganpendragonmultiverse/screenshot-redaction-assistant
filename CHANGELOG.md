@@ -1,5 +1,9 @@
 # Changelog
 
+## Unreleased · December 15, 2026
+
+- Require Pillow 13 for image processing. Python 3.11 or newer is now required.
+
 ## Unreleased · December 14, 2026
 
 - Export a reviewed RGB image as a raster PDF.
