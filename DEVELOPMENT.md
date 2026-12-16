@@ -40,3 +40,7 @@ Composite RGBA and palette transparency against opaque white before rendering pr
 - Document audit privacy and add oriented-image, review-gate and three-browser regressions.
 
 Run the complete source gates and installed built-wheel tests. Run `tests/browser_fixtures.py` with the installed package and a fresh private output directory, then `tests/browser_acceptance.mjs` in Chromium, Firefox and WebKit. These fixtures are synthetic. Protected CI and independent exact-head review remain required before release.
+
+## 1.5.0 verification
+
+Verify the installed wheel, flattened output and reviewed PDF export with Pillow 13 on Python 3.11 or newer.
